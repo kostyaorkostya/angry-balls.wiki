@@ -1,5 +1,5 @@
-- [code conventions](https://github.com/yazevnul/angry-balls/wiki/Code-conventions)
-- [protocol description](https://bitbucket.org/kostyabazhanov/angry-balls/wiki/Protocol%20description)
+- [Code conventions](https://github.com/yazevnul/angry-balls/wiki/Code-conventions)
+- [Protocol description](https://github.com/yazevnul/angry-balls/wiki/Protocol-description)
 - [JsonCpp](https://bitbucket.org/kostyabazhanov/angry-balls/wiki/JsonCpp)
 - [Viewer](Viewer)
 - [Server](Server)
