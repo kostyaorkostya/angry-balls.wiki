@@ -35,7 +35,7 @@
 #. В браузере открыть http://localhost:9010/
 #. Нажать кнопку "▶". Красные кружки должны немного двигаться.
 
-.. image:: https://bitbucket.org/repo/pMr6zp/images/3856760531-screenshot.png
+.. image:: http://i.imgur.com/iHTAs7j.png
    :alt: screenshot.png
 
 (Кнопка "▶" начинает периодический опрос вьюера о состоянии игрового поля, "■" прекращает опрос вьюера).
