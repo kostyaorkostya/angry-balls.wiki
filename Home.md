@@ -1,7 +1,7 @@
-- [Code conventions](https://github.com/yazevnul/angry-balls/wiki/Code-conventions)
-- [Protocol description](https://github.com/yazevnul/angry-balls/wiki/Protocol-description)
-- [JsonCpp](https://github.com/yazevnul/angry-balls/wiki/JsonCpp)
-- [Viewer](Viewer)
+- [Code conventions](Code-conventions)
+- [Protocol description](Protocol-description)
+- [JsonCpp](JsonCpp)
+- [Viewer](Server)
 - [Server](Server)
 
 # Useful links
